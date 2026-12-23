@@ -7,6 +7,9 @@ android:
   config:
     spellerPackageKey: https://pahkat.uit.no/main/packages/speller-crk?channel=nightly&platform=mobile
     spellerPath: crk-x-macron.bhfst
+    # These replace the two lines above, which only older versions of kbdgen read.
+    proofingPackage: main/proofing-crk
+    proofingTag: crk-x-macron
   primary:
     layers:
       default: |
@@ -34,6 +37,9 @@ iOS:
   config:
     spellerPackageKey: https://pahkat.uit.no/main/packages/speller-crk?channel=nightly&platform=mobile
     spellerPath: crk-x-macron.bhfst
+    # These replace the two lines above, which only older versions of kbdgen read.
+    proofingPackage: main/proofing-crk
+    proofingTag: crk-x-macron
   primary:
     layers:
       default: |

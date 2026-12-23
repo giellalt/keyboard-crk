@@ -6,6 +6,9 @@ android:
   config:
     spellerPackageKey: https://pahkat.uit.no/main/packages/speller-crk?channel=nightly&platform=mobile
     spellerPath: crk-x-predict_morphs.bhfst
+    # These replace the two lines above, which only older versions of kbdgen read.
+    proofingPackage: main/proofing-crk
+    proofingTag: crk
   primary:
     layers:
       default: |
@@ -33,6 +36,9 @@ iOS:
   config:
     spellerPackageKey: https://pahkat.uit.no/main/packages/speller-crk?channel=nightly&platform=mobile
     spellerPath: crk-x-predict_morphs.bhfst
+    # These replace the two lines above, which only older versions of kbdgen read.
+    proofingPackage: main/proofing-crk
+    proofingTag: crk
   primary:
     layers:
       default: |
